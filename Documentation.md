@@ -102,6 +102,7 @@ A string denoting which controller the iOS app should use to display this articl
 
 * "article" -- a normal article that presents a hero image and text in a detail view controller
 * "photoGallery" -- a post consisting of a series of images to be presented with captions
+* "video" -- a post consisting of a video 
 
 Example output:
 ``` javascript
