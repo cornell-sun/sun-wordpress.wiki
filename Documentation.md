@@ -2,7 +2,7 @@
 Wordpress plugin that extends the current core Wordpress functionality for the Cornell Sun iOS app
 
 # Added Post Information 
-Add additional information to the post object to prevent additional Wordpress API call. Please note that all extra fields are located within the `post_info_dict` dictionary in the response.
+Add additional information to the post object to prevent additional Wordpress API call. Please note that all extra fields are located within the `post_info_dict` dictionary in the response. The dictionary is added to existing post entries on the `/posts` endpoint as well as all of the custom post endpoints. There is no need to make a separate request to get this dictionary.
 
 ## author_dict
 
@@ -144,6 +144,12 @@ Example output:
 
 # `/trending` Endpoint
 
+## Example endpoint URL
+
+```
+http://cornellsun.com/wp-json/sun-backend-extension/v1/trending
+```
+
 ## Default response
 
 Returns top NUM_TRENDING_TAGS (currently 7) most popular tags as strings to be displayed in the search trending topics from the last 2 days.
@@ -163,15 +169,27 @@ Example output:
 
 # `/featured` Endpoint
 
+## Example endpoint URL
+
+```
+http://cornellsun.com/wp-json/sun-backend-extension/v1/featured
+```
+
 ## Default response
 
-Returns the extended post object for the first post displayed prominently on the home page of cornellsun.com.
+Returns the extended post object for the first post displayed prominently on the home page of cornellsun.com. Note that this post object contains the same `post_info_dict` as the `/posts` endpoint.
 
 # `/comments` Endpoint
 
 ## `/comments/{post_id}`
 
 Returns a list of comment objects for the post with ID `post_id`. `post_id` must be a number corresponding to a post's unique Wordpress identifier. If there are no comments for a given post, then an empty list `[]` is returned. If there is an error fetching the comments from Facebook, then the error will be returned. If there is an error going through the responses from the Facebook Graph API, then the exception is returned to the requester.
+
+### Example endpoint URL
+
+```
+http://cornellsun.staging.wpengine.com/wp-json/sun-backend-extension/v1/comments/2754605
+```
 
 ### Response comment object
 
