@@ -110,8 +110,9 @@ Example output:
 ```
 
 ## post_attachments_meta
+Contains all information necessary to display any associated attachments. Currently supports only posts with videos or photos. Uses the post_type_enum function in order to get the string representing the category of a post. Based on the category, calls the associated function to get the correct metadata for that article. 
 
-A list of attachment dictionaries containing all the information necessary to display any associated attachments, images, or media for a post.
+A post with photos will return attachment dictionaries containing all the information necessary to display any associated images for a post.
 
 Each attachment dictionary has the following attributes:
 * id: int -- the unique identifier for this media object in the Wordpress database
@@ -120,7 +121,7 @@ Each attachment dictionary has the following attributes:
 * author_name: String -- the name of the user who uploaded this image or media to the post
 * full: String -- the URL pointing to the full-sized image or media to be displayed
 
-Example output:
+Example output for a post which is categorized as a photoGallery:
 ``` javascript
 "post_attachments_meta": [
     {
@@ -131,6 +132,15 @@ Example output:
         "full": "http://cornellsun.com/wp-content/uploads/2017/11/BINGHAMTON-14.jpg"
     }
 ]
+
+```
+A post with video will return the URL of the video. 
+
+Example output for a post which is categorized as a video: 
+``` javascript
+"post_attachments_meta": [
+            "http://www.youtube.com/embed/HB_19pg-drU?version=3&rel=1&fs=1&autohide=2&showsearch=0&showinfo=1&iv_load_policy=1&wmode=transparent"
+        ]
 ```
 
 ## post_content_no_srcset
