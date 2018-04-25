@@ -116,6 +116,7 @@ A post will return attachment dictionaries containing all the information necess
 
 Each attachment dictionary has the following attributes:
 * id: int -- the unique identifier for this media object in the Wordpress database
+* name: String -- the picture file name 
 * caption: String -- the caption associated with this image on the post
 * media_type: String -- the type of this media object. Ex. "image/png", "image/jpg", etc.
 * author_name: String -- the name of the user who uploaded this image or media to the post
@@ -126,6 +127,7 @@ Example output for a post which is categorized as a photoGallery:
 "post_attachments_meta": [
     {
         "id": 2347113,
+        "name": "BINGHAMTON-14.jpg"
         "caption": "Facing the threat of losing a 20-point lead, Joel Davis (#23) was able to come up big in the second half for his team and stop the bleeding.",
         "media_type": "image/jpeg",
         "author_name": "Zachary Silver",
@@ -140,6 +142,7 @@ Example output for a post which is categorized as a video:
 ``` javascript
 "post_attachments_meta": {
             "id": null,
+            "name": null,
             "caption": null,
             "media_type": null,
             "author_name": null,
