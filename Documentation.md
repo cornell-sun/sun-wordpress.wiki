@@ -112,14 +112,14 @@ Example output:
 ## post_attachments_meta
 Contains all information necessary to display any associated attachments. Currently supports only posts with videos or photos. Uses the post_type_enum function in order to get the string representing the category of a post. Based on the category, calls the associated function to get the correct metadata for that article. 
 
-A post with photos will return attachment dictionaries containing all the information necessary to display any associated images for a post.
+A post will return attachment dictionaries containing all the information necessary to display any associated attachments for a post.
 
 Each attachment dictionary has the following attributes:
 * id: int -- the unique identifier for this media object in the Wordpress database
 * caption: String -- the caption associated with this image on the post
 * media_type: String -- the type of this media object. Ex. "image/png", "image/jpg", etc.
 * author_name: String -- the name of the user who uploaded this image or media to the post
-* full: String -- the URL pointing to the full-sized image or media to be displayed
+* url: String -- the URL pointing to the full-sized image or media to be displayed
 
 Example output for a post which is categorized as a photoGallery:
 ``` javascript
@@ -129,18 +129,22 @@ Example output for a post which is categorized as a photoGallery:
         "caption": "Facing the threat of losing a 20-point lead, Joel Davis (#23) was able to come up big in the second half for his team and stop the bleeding.",
         "media_type": "image/jpeg",
         "author_name": "Zachary Silver",
-        "full": "http://cornellsun.com/wp-content/uploads/2017/11/BINGHAMTON-14.jpg"
+        "url": "http://cornellsun.com/wp-content/uploads/2017/11/BINGHAMTON-14.jpg"
     }
 ]
 
 ```
-A post with video will return the URL of the video. 
+A post with video will return only the URL of the video. All other fields will be NULL. 
 
 Example output for a post which is categorized as a video: 
 ``` javascript
-"post_attachments_meta": [
-            "http://www.youtube.com/embed/HB_19pg-drU?version=3&rel=1&fs=1&autohide=2&showsearch=0&showinfo=1&iv_load_policy=1&wmode=transparent"
-        ]
+"post_attachments_meta": {
+            "id": null,
+            "caption": null,
+            "media_type": null,
+            "author_name": null,
+            "url": "http://www.youtube.com/embed/HB_19pg-drU"
+        }
 ```
 
 ## post_content_no_srcset
