@@ -204,7 +204,7 @@ Returns the extended post object for the first post displayed prominently on the
 
 ## With Category
 
-Returns the featured posts within a given category. The category slug should be used instead of the full name. 
+Returns the featured post within a given category. The category slug should be used instead of the full name. 
 
 # `/comments` Endpoint
 
