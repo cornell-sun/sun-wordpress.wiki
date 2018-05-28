@@ -192,9 +192,19 @@ Example output:
 http://cornellsun.com/wp-json/sun-backend-extension/v1/featured
 ```
 
+```
+http://cornellsun.com/wp-json/sun-backend-extension/v1/featured/movies
+```
+
 ## Default response
 
-Returns the extended post object for the first post displayed prominently on the home page of cornellsun.com. Note that this post object contains the same `post_info_dict` as the `/posts` endpoint.
+Returns the extended post object for the first post displayed prominently on the home page of cornellsun.com. 
+
+## With Category
+
+Returns the featured posts within a given category. The category slug should be used instead of the full name. 
+
+Note that the post object returned by the featured endpoint contains the same `post_info_dict` as the `/posts` endpoint.
 
 # `/comments` Endpoint
 
