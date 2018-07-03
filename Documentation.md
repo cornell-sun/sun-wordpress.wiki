@@ -282,3 +282,20 @@ http://cornellsun.staging.wpengine.com/wp-json/sun-backend-extension/v1/comments
     }
 ]
 ```
+# `/urltoid` Endpoint
+
+## `/urltoid?url={url}`
+
+This endpoint is used to convert from a URL of a given article or post into an integer post ID. If the URL does not correspond to an article, then the endpoint will return `0`. Note that the URL is taken as a normal GET parameter (`?url={url}`) rather than being embedded in the URL string (`/urltoid/{url}`).
+
+### Example Request
+
+```
+http://cornellsun.staging.wpengine.com/wp-json/sun-backend-extension/v1/urltoid?url=http://cornellsun.staging.wpengine.com/2018/02/14/the-nines-recommended-to-be-a-historical-landmark-owners-promise-to-fight-all-the-way-against-designation/
+```
+
+### Example Response
+
+``` javascript
+2754605
+```
