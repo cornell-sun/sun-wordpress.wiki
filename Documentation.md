@@ -7,7 +7,14 @@ Add additional information to the post object to prevent additional Wordpress AP
 ## author_dict
 
 List of author dictionaries
+* id: Integer -- author id on the website
 * name: String -- the display name of the author on the website
+* avatar_url: String -- display image of the author on the website
+* bio: String -- the description of the author on the website
+* link: String -- link to the author page on the website
+* twitter: String -- author's twitter
+* linkedin: String -- author's linked
+* email: String -- author's email
 
 Example output:
 ``` javascript
