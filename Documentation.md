@@ -7,7 +7,6 @@ Add additional information to the post object to prevent additional Wordpress AP
 ## author_dict
 
 List of author dictionaries
-Values are null by default
 * id: Integer -- author id on the website
 * name: String -- the display name of the author on the website
 * avatar_url: String -- display image of the author on the website
@@ -16,6 +15,7 @@ Values are null by default
 * twitter: String -- author's twitter
 * linkedin: String -- author's linked
 * email: String -- author's email
+Values are null by default
 
 Example output:
 ``` javascript
