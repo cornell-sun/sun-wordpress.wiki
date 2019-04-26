@@ -15,6 +15,7 @@ List of author dictionaries
 * twitter: String -- author's twitter
 * linkedin: String -- author's linked
 * email: String -- author's email
+
 Values are null by default
 
 Example output:
