@@ -7,6 +7,7 @@ Add additional information to the post object to prevent additional Wordpress AP
 ## author_dict
 
 List of author dictionaries
+Values are null by default
 * id: Integer -- author id on the website
 * name: String -- the display name of the author on the website
 * avatar_url: String -- display image of the author on the website
@@ -18,11 +19,18 @@ List of author dictionaries
 
 Example output:
 ``` javascript
-"author_dict": [
-    {
-        "name": "BreAnne Fleer"
-    }
-]
+""author_dict": [
+        {
+          "id": 61,
+          "name": "Gabrielle Leung",
+          "avatar_url": "https:\/\/secure.gravatar.com\/avatar\/f3d05e2370b06e0e53933c34860829ea?s=96&d=mm&r=g",
+          "bio": null,
+          "link": "https:\/\/cornellsun.com\/author\/gabyleung\/",
+          "twitter": null,
+          "linkedin": null,
+          "email": "gl376@cornell.edu"
+        }
+      ]
 ```
 
 ## featured_media_url_string
