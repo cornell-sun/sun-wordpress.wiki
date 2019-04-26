@@ -20,7 +20,7 @@ Values are null by default
 
 Example output:
 ``` javascript
-""author_dict": [
+"author_dict": [
         {
           "id": 61,
           "name": "Gabrielle Leung",
