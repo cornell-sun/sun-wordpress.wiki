@@ -239,7 +239,7 @@ https://cornellsun.staging.wpengine.com/wp-json/sun-backend-extension/v1/author/
 Most of the attributes are similar to the author_dict object outlined in the earlier section. Only a subset of the attributes are listed.
 
 * **id**: *String* -- The unique author identifier for the author in Wordpress
-* **posts**: *Post Object List* -- See the *Added Post Information* section for more details on the Post Object
+* **posts**: *Post Object List* -- See the **Added Post Information** section for more details on the Post Object
 * **target_name**: *String* -- The url-decoded name passed to the endpoint. This is included in case we pass a name which can match more than 1 authors' name in the Wordpress database and thus allows us to identify the offending query
 
 ### Example response
@@ -254,7 +254,7 @@ Most of the attributes are similar to the author_dict object outlined in the ear
   "twitter": "",
   "linkedin": "https://www.linkedin.com/in/mihika-badjate-060a36178",
   "email": "mbadjate@cornellsun.com",
-  "posts": [...(see post_info_dict)],
+  "posts": [...(see **Added Post Information**)],
   "target_name": "Mihika Badjate"
 }
 
