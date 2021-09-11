@@ -222,7 +222,50 @@ Returns the extended post object for the first post displayed prominently on the
 
 Returns the featured post within a given category. The category slug should be used instead of the full name. 
 
+# `/author` Endpoint
+
+## `/author/{author_name}`
+
+Returns a list of post_info_dict containing posts associated with the target author_name.
+
+### Example endpoint URL
+
+```
+https://cornellsun.staging.wpengine.com/wp-json/sun-backend-extension/v1/author/Mihika%20Badjate
+```
+
+### Response author object
+
+Most of the attributes are similar to the author_dict object outlined in the earlier section. Only a subset of the attributes are listed.
+
+* **id**: *String* -- The unique author identifier for the author in Wordpress
+* **posts**: *Post Object List* -- See the *Added Post Information* section for more details on the Post Object
+* **target_name**: *String* -- The url-decoded name passed to the endpoint. This is included in case we pass a name which can match more than 1 authors' name in the Wordpress database and thus allows us to identify the offending query
+
+### Example response
+
+``` javascript
+
+{
+  "id": "957",
+  "name": "Mihika Badjate",
+  "avatar_url": "https://secure.gravatar.com/avatar/68ca2a0c359b143d03f86a885dfbabd6?s=96&d=mm&r=g",
+  "bio": "Mihika Badjate is a member of the Class of 2023 in the College of Arts and Sciences. She is a staff writer for the news department and can be reached at mbadjate@cornellsun.com.",
+  "twitter": "",
+  "linkedin": "https://www.linkedin.com/in/mihika-badjate-060a36178",
+  "email": "mbadjate@cornellsun.com",
+  "posts": [...(see post_info_dict)],
+  "target_name": "Mihika Badjate"
+}
+
+
+```
+
 # `/comments` Endpoint
+
+## Note
+
+The comments endpoint is currently unused. The Cornell Daily Sun ceased including comments on their web articles.
 
 ## `/comments/{post_id}`
 
